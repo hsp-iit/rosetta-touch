@@ -36,8 +36,8 @@ for transfer to new units.
 Under way:
 
 - **A fourth sensor family:** XELA uSkin, a magnetic three-axis taxel sensor.
-- **Two units of every sensor family, and more for DIGIT**, whose units differ far more from one another than GelSight
-  Mini and Daimon units do.
+- **Two units of every sensor family.** DIGIT needs them most, since its units are known to generalise poorly to one
+  another; for GelSight Mini and Daimon, whose units are much more consistent, the second unit is mainly a check.
 - **About 50 indenters.**
 - **Force trajectories modelled on manipulation:** grip force followed by load force, tangential force changing direction at constant grip, grip-force cycling, faster loading and release, and long holds.
 
