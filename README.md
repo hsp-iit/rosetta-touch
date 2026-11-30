@@ -36,8 +36,8 @@ for transfer to new units.
 Under way:
 
 - **A fourth sensor family:** XELA uSkin, a magnetic three-axis taxel sensor.
-- **Three units of every sensor family.**
-- **About 70 indenters.**
+- **Two units of every sensor family.**
+- **About 50 indenters.**
 - **Force trajectories modelled on manipulation:** grip force followed by load force, tangential force changing direction at constant grip, grip-force cycling, faster loading and release, and long holds.
 
 ## What is recorded
