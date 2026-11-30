@@ -1,6 +1,7 @@
 # Rosetta Touch
 
-**A dataset of the same contacts, recorded on different tactile sensors with the applied force matched across them.**
+**A force-matched tactile dataset across sensors:** the same contacts, recorded on different tactile sensors with the
+applied force matched across them.
 
 Tactile models and policies trained on one sensor rarely survive a change of sensor, or even a change of unit of the
 same sensor model, because each device turns the same contact into a different signal. Rosetta Touch records the same
@@ -83,13 +84,12 @@ Under way:
 
 ## Paper
 
-J. Hou, G. M. Caddeo, P. Marra, F. Donato, R. Camoriano and L. Natale, *Rosetta Touch: a dataset of the same contacts,
-force-matched across tactile sensors*, preprint, 2026. The link will be added here once the preprint is online.
+J. Hou, G. M. Caddeo, P. Marra, F. Donato, R. Camoriano and L. Natale, *Rosetta Touch: a force-matched tactile dataset across sensors*, preprint, 2026. The link will be added here once the preprint is online.
 
 ```bibtex
 @misc{hou2026rosettatouch,
   author = {Hou, Jingchao and Caddeo, Gabriele M. and Marra, Pasquale and Donato, Francesco and Camoriano, Raffaello and Natale, Lorenzo},
-  title  = {Rosetta Touch: a dataset of the same contacts, force-matched across tactile sensors},
+  title  = {Rosetta Touch: a force-matched tactile dataset across sensors},
   year   = {2026},
   note   = {Preprint}
 }
