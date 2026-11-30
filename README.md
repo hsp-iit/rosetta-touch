@@ -12,8 +12,8 @@ sensor that recorded the same physical state.
 
 ![The same press recorded on three sensors](assets/same_press_three_sensors.png)
 
-*One press recorded on DIGIT, GelSight Mini and Daimon (5.8 N normal, 2.1 N tangential force), and the force measured
-in the three recordings of that trial.*
+*One press recorded on DIGIT, GelSight Mini and Daimon: the same trial of the ring indenter at the centre of the contact
+area (4.3 N normal, 0.7 N tangential force), and the force measured in the three recordings of that trial.*
 
 ## Status
 
